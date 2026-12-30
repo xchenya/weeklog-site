@@ -15,7 +15,6 @@
     document.querySelectorAll("[data-theme-toggle]").forEach(button => {
       const dark = theme === "dark";
       const label = dark ? "切换为浅色主题" : "切换为深色主题";
-      button.textContent = dark ? "浅色" : "深色";
       button.setAttribute("aria-label", label);
       button.title = label;
       button.hidden = false;
