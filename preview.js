@@ -2,8 +2,6 @@
   const dialog = document.getElementById("image-viewer");
   if (!dialog || typeof dialog.showModal !== "function") return;
   const image = document.getElementById("image-viewer-image");
-  const title = document.getElementById("image-viewer-title");
-  const original = document.getElementById("image-viewer-original");
   const close = dialog.querySelector(".image-viewer-close");
   let trigger = null;
 
@@ -13,10 +11,9 @@
       event.preventDefault();
       trigger = link;
       const thumbnail = link.querySelector("img");
-      title.textContent = link.dataset.previewTitle || "截图预览";
-      image.alt = thumbnail ? thumbnail.alt : title.textContent;
+      dialog.setAttribute("aria-label", (link.dataset.previewTitle || "图片") + "预览");
+      image.alt = thumbnail ? thumbnail.alt : "应用截图";
       image.src = link.href;
-      original.href = link.href;
       dialog.showModal();
       document.body.classList.add("image-viewer-open");
       close.focus();
