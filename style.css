@@ -31,11 +31,10 @@
 body.image-viewer-open{overflow:hidden}
 @media(max-width:480px){.image-viewer img{max-width:calc(100vw - 16px);max-height:calc(100dvh - 96px)}}
 
-/* Version 1.1 screenshot selector and upgrade notes. */
+/* Version 1.1 screenshot selector. */
 .hero p{max-width:26em;text-wrap:pretty}
+[data-weeklog-download-version]:empty{display:none}
 .hero .button [data-weeklog-download-version]{font-size:13px;font-weight:500;font-variant-numeric:tabular-nums}
-.upgrade-link{display:inline-block;margin-top:16px;font-size:13px;color:var(--muted);text-underline-offset:3px}
-.upgrade-link:hover{color:var(--blue)}
 .preview-link{border-radius:inherit}
 .showcase{grid-template-columns:minmax(0,1.17fr) minmax(0,.83fr);gap:48px}
 .edition{display:block;font-size:14px;font-weight:650;color:var(--blue);margin-bottom:6px}
@@ -97,6 +96,6 @@ body.image-viewer-open{overflow:hidden}
 }
 @media(max-width:359px){
   .hero .actions .button.secondary{padding-inline:8px;gap:4px;font-size:13px}
-  .store-badge img,.hero .actions .button.secondary{height:42px}
+  .store-badge img,.hero .actions .button.secondary{height:38px}
   .hero h1{font-size:38px}
 }

@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="WeekLog 技术支持。了解从 1.0 升级到 1.1 时如何保留记录、导入和导出 JSON 备份、更改数据文件夹、生成周报和管理托盘。">
+  <meta name="description" content="WeekLog 技术支持。了解如何记录工作、生成周报、使用 JSON 备份、更改数据文件夹和管理托盘。">
   <title>技术支持 · WeekLog</title>
   <link rel="icon" href="assets/logo.png" type="image/png">
   <link rel="canonical" href="https://weeklog.xcheny.com/support.html">
   <script src="theme.js?v=20261231-5"></script>
-  <link rel="stylesheet" href="style.css?v=20270102-11">
+  <link rel="stylesheet" href="style.css?v=20270102-12">
   <script src="download.js?v=1" defer></script>
 </head>
 <body>
@@ -19,19 +19,10 @@
     <h1>技术支持</h1>
     <p class="intro">WeekLog 周报助手 · Windows 10 / 11（x64）</p>
     <nav class="contents" aria-label="帮助主题">
-      <a href="#upgrade">升级与旧记录</a><a href="#start">使用指南</a><a href="#data">存储与备份</a><a href="#download">下载安装</a><a href="#help">反馈问题</a>
+      <a href="#start">使用指南</a><a href="#data">存储与备份</a><a href="#download">下载安装</a><a href="#help">反馈问题</a>
     </nav>
 
-    <h2 id="upgrade">从 1.0 升级后，原来的记录在哪？</h2>
-    <p>1.1 使用新的数据文件夹，首次打开时不会自动载入 1.0 的记录。看到空白列表时，请先保留原来的文件，避免卸载、重置或清理应用数据。</p>
-    <ol class="steps">
-      <li><strong>留一份旧数据。</strong>完全退出 WeekLog，将 1.0 的 <code>weeklog-data.json</code> 复制到单独的备份文件夹。常见位置是 <code>%APPDATA%\weeklog\weeklog-data.json</code>。商店版的实际目录可能由 Windows 重定向。找不到时，可在当前用户的 AppData 文件夹中按文件名搜索。</li>
-      <li><strong>保留新版已经写好的内容。</strong>如果你在 1.1 中添加过记录，先保存草稿，再到「设置」的「存储与备份」中选择「导出」，把新版备份另存到其他位置。</li>
-      <li><strong>预览后再决定。</strong>在「存储与备份」中点「导入」，选择刚复制的旧版 JSON 文件。核对工作记录和周报的数量。数量不符、文件无法识别或不想替换时，取消操作并保留两份文件。</li>
-    </ol>
-    <p class="callout"><strong>「确认替换」会用导入内容替换当前位置的数据，并清除未保存的草稿。</strong>两份数据不会自动合并。想分开保留时，可以先切换到一个新的空文件夹，再把旧记录导入那里。</p>
-
-    <h2 id="start">开始使用 WeekLog 1.1</h2>
+    <h2 id="start">开始使用 WeekLog</h2>
     <ol class="steps">
       <li><strong>记录工作。</strong>在「工作记录」中点「新增记录」，写下进展，按需要加上分类和标签。新增时误点取消，再次点「新增记录」就能继续填写。</li>
       <li><strong>接着跟进。</strong>上周有未完成的事项时，点「继承上周未完成事项」，勾选要继续做的工作。本周会生成新记录，上周的内容保留。</li>
@@ -52,15 +43,15 @@
     </details>
 
     <h2 id="data">存储与备份</h2>
-    <p>工作记录和周报保存在本机。进入「设置」的「存储与备份」，在「数据文件夹」下查看当前路径或点击「打开文件夹」。1.1 默认路径通常是 <code>%APPDATA%\weeklog\storage-v2\default</code>，以应用显示的位置为准。</p>
+    <p>工作记录和周报保存在本机。进入「设置」的「存储与备份」，在「数据文件夹」下查看当前路径或点击「打开文件夹」。默认路径通常是 <code>%APPDATA%\weeklog\storage-v2\default</code>，以应用显示的位置为准。</p>
     <details>
       <summary>换一个数据文件夹，记录能一起带过去吗？</summary>
       <p>先保存草稿并导出备份，再点「更改位置」，选择本机上的空文件夹。「迁移现有数据」会复制原来的内容，切换后原文件仍保留。「从空白开始」会在新位置单独记录。</p>
-      <p>选择含有可识别的 1.1 数据的文件夹时，可以点「使用已有数据」。两个文件夹独立保存，不会互相同步。想回到原处，请重新选择原文件夹或使用「恢复默认位置」。</p>
+      <p>选择已有 WeekLog 数据的文件夹时，可以点「使用已有数据」。两个文件夹独立保存，不会互相同步。想回到原处，请重新选择原文件夹或使用「恢复默认位置」。</p>
     </details>
     <details>
       <summary>换电脑前怎么备份？导出周报就够了吗？</summary>
-      <p>请先保存需要保留的草稿，在「存储与备份」中点「导出」，把生成的 JSON 文件复制到安全的位置。在新电脑上安装 1.1 后，选择「导入」并核对预览，再决定是否替换。确认能读到记录之前，请保留原件。</p>
+      <p>请先保存需要保留的草稿，在「存储与备份」中点「导出」，把生成的 JSON 文件复制到安全的位置。在新电脑上打开 WeekLog，点「导入」并核对预览。确认替换会覆盖当前位置的数据并清除未保存的草稿。请保留原件，直到确认可以读取记录。</p>
       <p>Markdown 和 TXT 适合阅读或分享单份周报。要还原工作记录、历史周报和模板，请用 JSON 备份。</p>
     </details>
     <details>
@@ -74,12 +65,12 @@
     </details>
 
     <h2 id="download">下载安装</h2>
-    <p>推荐通过 <a href="https://apps.microsoft.com/detail/9PP1HZ41CGNC">Microsoft Store</a> 安装和更新。官网截图展示 1.1.0 的功能。不同渠道的发布时间可能不同，在 1.1 中可到「设置」的「关于」查看实际版本。</p>
-    <p><strong>独立安装包 <span data-weeklog-download-version>v1.0.0</span> · x64</strong><br>
-      <a data-weeklog-download="official" href="https://github.com/xchenya/weeklog-site/releases/download/v1.0.0/WeekLog-1.0.0-x64-Setup.exe">从 GitHub 直接下载</a> ·
-      <a data-weeklog-download="checksum" href="https://github.com/xchenya/weeklog-site/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256 校验文件</a>
+    <p>推荐通过 <a href="https://apps.microsoft.com/detail/9PP1HZ41CGNC">Microsoft Store</a> 安装，或在下方下载独立安装包。在「设置」的「关于」中可以查看已安装的版本。</p>
+    <p><strong>独立安装包 <span data-weeklog-download-version></span> · x64</strong><br>
+      <a data-weeklog-download="official" href="https://github.com/xchenya/weeklog-site/releases/latest">从 GitHub 直接下载</a> ·
+      <a data-weeklog-download="checksum" href="https://github.com/xchenya/weeklog-site/releases/latest/download/SHA256SUMS.txt">SHA-256 校验文件</a>
     </p>
-    <p>独立版需要手动更新。1.0.0 的 EXE 未使用受信任的代码签名证书，Windows 可能显示安全提示。请核对下载来源和校验值，如有疑问，使用商店版。</p>
+    <p>独立安装包未签名，Windows 可能显示安全提示。请核对下载来源和校验值，如有疑问，使用商店版。</p>
 
     <h2 id="help">反馈问题或建议</h2>
     <p>请在 <a href="https://github.com/xchenya/weeklog-site/issues">GitHub Issues</a> 中说明 WeekLog 版本、安装渠道、Windows 版本、复现步骤及错误提示。</p>
@@ -87,15 +78,12 @@
 
     <section lang="en" aria-labelledby="en">
       <h2 class="en" id="en">Technical support</h2>
-      <p>WeekLog is an offline weekly report app for Windows 10 and 11 (x64). No account is required. This guide covers 1.1.0. The Store and standalone installer may offer different versions.</p>
-      <h3>Moving from 1.0 to 1.1</h3>
-      <p>Version 1.1 starts in a new folder. An empty list does not mean your old records were deleted. Before upgrading, quit WeekLog and copy <code>%APPDATA%\weeklog\weeklog-data.json</code> to a separate location. Windows can redirect Store app data. If you already upgraded, look for the file before you uninstall, reset or clean up app data.</p>
-      <p>Save any drafts and export any new records first. In Settings (设置), open Storage and backup (存储与备份), choose Import (导入) and preview the old JSON copy. Check the record and report counts. Confirming replaces the current data and clears unsaved drafts. To keep both sets separate, switch to an empty folder before importing.</p>
+      <p>WeekLog is an offline weekly report app for Windows 10 and 11 (x64). No account is required.</p>
       <h3>Local data and backups</h3>
-      <p>Use Open folder (打开文件夹) to locate the active folder. Choose Change location (更改位置) to copy existing data into an empty folder or start fresh. Use Export (导出) for a JSON backup you can import on another PC. Markdown and TXT exports contain individual reports only.</p>
+      <p>Use Open folder (打开文件夹) to locate the active folder. Choose Change location (更改位置) to copy existing data into an empty folder or start fresh. Use Export (导出) for a JSON backup you can import on another PC. Check the preview before confirming an import. Confirmation replaces the current data and clears unsaved drafts. Markdown and TXT exports contain individual reports only.</p>
       <p>If a folder is unavailable, check access and retry before making changes. Ignore (忽略) starts in a separate empty folder and leaves the original files in place. To fully quit while running in the background, right-click the WeekLog tray icon and select 退出 WeekLog.</p>
       <h3>Downloads and feedback</h3>
-      <p>Install or update through the <a href="https://apps.microsoft.com/detail/9PP1HZ41CGNC">Microsoft Store</a>. The independent EXE <span data-weeklog-download-version>v1.0.0</span> requires manual updates. The 1.0.0 installer is unsigned. See <a href="#download">download links and checksums</a>.</p>
+      <p>Install through the <a href="https://apps.microsoft.com/detail/9PP1HZ41CGNC">Microsoft Store</a>. The standalone installer <span data-weeklog-download-version></span> is unsigned. See <a href="#download">download links and checksums</a>.</p>
       <p>Please report bugs or suggestions through <a href="https://github.com/xchenya/weeklog-site/issues">GitHub Issues</a>. Include the app version, install channel, Windows version, steps and a redacted error message. Issues are public. Do not share personal details, work records, credentials or backups. See the <a href="privacy.html#en">Privacy Policy</a>.</p>
     </section>
   </article>
