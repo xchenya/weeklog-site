@@ -1,9 +1,63 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="WeekLog 周报助手：记录每天的工作，快速整理每周工作成果。离线使用，本地存储。"><title>WeekLog · 周报助手</title><link rel="icon" href="assets/logo.png" type="image/png"><script src="theme.js?v=20261231-5"></script><script src="preview.js?v=20261231-2" defer></script><link rel="stylesheet" href="style.css?v=20261231-5"><script src="download.js?v=1" defer></script></head>
-<body><header class="wrap nav"><a class="brand" href="./"><img src="assets/logo.png" alt="">WeekLog</a><nav aria-label="主导航"><a href="./" aria-current="page">首页</a><a href="privacy.html">隐私政策</a><a href="support.html">技术支持</a><button type="button" class="theme-toggle" data-theme-toggle aria-label="切换为深色主题" title="切换为深色主题" hidden><svg class="theme-icon theme-icon-moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.3A8.7 8.7 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"></path></svg><svg class="theme-icon theme-icon-sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg></button></nav></header>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WeekLog 是一款离线使用的 Windows 周报助手。按日期记录工作，用自己的模板生成周报，复制或导出 Markdown 和 TXT。查看 1.1.0 功能截图、安装和升级说明。">
+  <title>WeekLog · 周报助手</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="canonical" href="https://weeklog.xcheny.com/">
+  <script src="theme.js?v=20261231-5"></script>
+  <link rel="stylesheet" href="style.css?v=20270102-11">
+  <script src="preview.js?v=20270102-11" defer></script>
+  <script src="download.js?v=1" defer></script>
+</head>
+<body>
+<header class="wrap nav"><a class="brand" href="./"><img src="assets/logo.png" alt="">WeekLog</a><nav aria-label="主导航"><a href="./" aria-current="page">首页</a><a href="privacy.html">隐私政策</a><a href="support.html">技术支持</a><button type="button" class="theme-toggle" data-theme-toggle aria-label="切换为深色主题" title="切换为深色主题" hidden><svg class="theme-icon theme-icon-moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.9 13.3A8.7 8.7 0 0 1 10.7 3.1a9 9 0 1 0 10.2 10.2Z"></path></svg><svg class="theme-icon theme-icon-sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"></path></svg></button></nav></header>
 <main class="wrap">
-<section class="hero"><div><h1>记下每天，<span>整理每一周。</span></h1><p>WeekLog 是一款简洁的 Windows 周报助手。随手记下工作进展，自动按周整理，快速生成可复制、可导出的周报。</p><div class="actions"><a class="store-badge" href="https://get.microsoft.com/installer/download/9PP1HZ41CGNC?referrer=appbadge" target="_self"><picture data-theme-badge><source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/zh-cn%20light.svg"><img src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200" alt="从 Microsoft Store 获取 WeekLog"></picture></a><a class="button secondary" href="https://gh-proxy.org/https://github.com/xchenya/weeklog-site/releases/download/v1.0.0/WeekLog-1.0.0-x64-Setup.exe" data-weeklog-download="installer">下载独立安装包</a></div></div><figure class="preview"><a class="preview-link" href="assets/records.png" data-preview-title="工作记录" aria-label="查看工作记录页面大图"><img src="assets/records.png" alt="WeekLog 工作记录页面，包括当前周次与日常工作事项" width="1920" height="1080"></a></figure></section>
-<section class="features" aria-label="主要功能"><article class="feature"><h2>轻松记录</h2><p>新增、编辑或删除工作事项，自动识别 ISO 周次和日期。</p></article><article class="feature"><h2>按周整理</h2><p>自动生成周报，支持预览、复制以及 Markdown、TXT 导出。</p></article><article class="feature"><h2>无需登录</h2><p>离线使用，工作记录与历史周报保存在本机，可随时搜索和编辑。</p></article></section>
-<section class="section"><figure class="preview"><a class="preview-link" href="assets/report.png" data-preview-title="周报生成" aria-label="查看周报生成页面大图"><img src="assets/report.png" alt="WeekLog 周报生成页面及报告预览" width="1920" height="1080" loading="lazy"></a></figure><div><h2>把时间留给工作，<br>把整理交给 WeekLog。</h2><p>在一处集中管理本周进展和历史周报，按需要调整内容。浅色、深色或跟随系统主题，让记录融入日常工作。</p><a href="support.html">查看使用指南</a></div></section>
-</main><footer class="wrap footer"><span>© 2026 xcheny · WeekLog</span><nav aria-label="页脚导航"><a href="privacy.html">隐私政策</a><a href="support.html">技术支持</a></nav></footer><dialog class="image-viewer" id="image-viewer" aria-label="图片预览"><button type="button" class="image-viewer-close" aria-label="关闭图片预览" autofocus><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button><img id="image-viewer-image" alt=""></dialog></body></html>
+  <section class="hero">
+    <div>
+      <h1>记下每天，<span>整理每一周。</span></h1>
+      <p>WeekLog 是一款离线使用的 Windows 周报助手。平时随手记下工作进展，按周生成可编辑的初稿。</p>
+      <div class="actions"><a class="store-badge" href="https://get.microsoft.com/installer/download/9PP1HZ41CGNC?referrer=appbadge" target="_self"><picture data-theme-badge><source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/zh-cn%20light.svg"><img src="https://get.microsoft.com/images/zh-cn%20dark.svg" width="200" alt="从 Microsoft Store 获取 WeekLog"></picture></a><a class="button secondary" href="https://gh-proxy.org/https://github.com/xchenya/weeklog-site/releases/download/v1.0.0/WeekLog-1.0.0-x64-Setup.exe" data-weeklog-download="installer">下载 EXE <span data-weeklog-download-version>v1.0.0</span></a></div>
+      <a class="upgrade-link" href="support.html#upgrade">从 1.0 升级到 1.1 前，如何保留旧记录？</a>
+    </div>
+    <figure class="preview">
+      <a class="preview-link" href="assets/v1.1/02-Records.png" data-preview-title="工作记录" aria-label="放大查看工作记录截图">
+        <img src="assets/v1.1/02-Records.png" width="1920" height="1080" alt="WeekLog 1.1.0 工作记录，按日期列出工作事项、分类、标签和完成状态" fetchpriority="high">
+      </a>
+    </figure>
+  </section>
+
+  <section class="features" aria-label="主要功能">
+    <article class="feature"><h2>随手记下进展</h2><p>用分类和标签区分项目。新增记录时误点取消，下次打开还能接着写。</p></article>
+    <article class="feature"><h2>上周的事，接着做</h2><p>勾选上周没做完的事项，带到本周继续跟进。原来的记录照常保留。</p></article>
+    <article class="feature"><h2>数据留在本机</h2><p>无需注册或登录。自己选择数据文件夹，也可以随时导出一份 JSON 备份。</p></article>
+  </section>
+
+  <section class="section showcase" aria-labelledby="showcase-title">
+    <figure class="preview">
+      <a class="preview-link" href="assets/v1.1/01-Report.png" data-preview-title="周报生成" aria-label="放大查看周报生成截图">
+        <img src="assets/v1.1/01-Report.png" width="1920" height="1080" alt="左侧编辑本周工作、总结和下周计划，右侧实时预览周报" loading="lazy">
+      </a>
+    </figure>
+    <div class="showcase-copy">
+      <span class="edition">WeekLog 1.1.0 功能预览</span>
+      <h2 id="showcase-title">从工作记录到周报</h2>
+      <nav class="shots" aria-label="切换功能截图">
+        <a href="assets/v1.1/01-Report.png" data-alt="左侧编辑本周工作、总结和下周计划，右侧实时预览周报" data-caption="按分类选取本周的工作记录，补上总结和下周计划。右侧同步显示整理好的周报。" aria-current="true">周报生成</a>
+        <a href="assets/v1.1/03-Draft.png" data-alt="新增工作记录窗口中恢复了上次未写完的草稿" data-caption="新增记录时点了取消，写过的内容会留下来。下次点「新增记录」，从上次停下的地方继续。">草稿续写</a>
+        <a href="assets/v1.1/05-Templates.png" data-alt="暖纸主题下的周报模板和自定义章节" data-caption="项目进展和活动复盘可以各用一套模板。复制已有模板，再按需要增减章节。">周报模板</a>
+        <a href="assets/v1.1/04-Export.png" data-alt="深色主题下的 Markdown 原文与导出菜单" data-caption="直接复制周报发给同事，或把它导出成 Markdown、TXT 文件，存进自己的文档库。">复制导出</a>
+        <a href="assets/v1.1/06-History.png" data-alt="按月份整理的历史周报和收藏标记" data-caption="按月份翻阅往期周报，用关键词找回某次进展。经常参考的周报可以加入收藏。">历史周报</a>
+        <a href="assets/v1.1/07-Preferences.png" data-alt="外观设置中的主题、强调色、列表间距和托盘选项" data-caption="选择浅色、暖纸、深色或跟随系统，搭配喜欢的强调色。开启紧凑列表，一屏能看更多记录。">外观设置</a>
+      </nav>
+      <p class="caption" aria-live="polite" aria-atomic="true">按分类选取本周的工作记录，补上总结和下周计划。右侧同步显示整理好的周报。</p>
+      <a class="guide" href="support.html#start">查看使用指南</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap footer"><span>© 2026–2027 xcheny · WeekLog</span><nav aria-label="页脚导航"><a href="privacy.html">隐私政策</a><a href="support.html">技术支持</a></nav></footer>
+<dialog class="image-viewer" id="image-viewer" aria-label="图片预览"><button type="button" class="image-viewer-close" aria-label="关闭图片预览" autofocus><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg></button><img id="image-viewer-image" alt=""></dialog>
+</body>
+</html>

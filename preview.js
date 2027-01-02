@@ -1,4 +1,28 @@
 (() => {
+  const panel = document.querySelector(".showcase");
+  if (!panel) return;
+  const preview = panel.querySelector(".preview-link");
+  const image = preview.querySelector("img");
+  const copy = panel.querySelector(".caption");
+  const links = panel.querySelectorAll(".shots a");
+  links.forEach(link => {
+    link.addEventListener("click", event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (link.hasAttribute("aria-current")) return;
+      links.forEach(item => item.removeAttribute("aria-current"));
+      link.setAttribute("aria-current", "true");
+      preview.href = link.href;
+      preview.dataset.previewTitle = link.textContent;
+      preview.setAttribute("aria-label", "放大查看" + link.textContent + "截图");
+      image.alt = link.dataset.alt;
+      image.src = link.href;
+      copy.textContent = link.dataset.caption;
+    });
+  });
+})();
+
+(() => {
   const dialog = document.getElementById("image-viewer");
   if (!dialog || typeof dialog.showModal !== "function") return;
   const image = document.getElementById("image-viewer-image");
